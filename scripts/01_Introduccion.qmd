@@ -1,0 +1,31 @@
+---
+title: Introduccion a R
+date: 2025-09-23
+date-format: short
+format: pdf
+---
+
+## Conceptos básicos
+
+En esta sección revisaremos los elementos y objetos básicos de R.
+
+Primero veremos los vectores.
+
+```{r}
+##### VECTORES ######
+
+## Primeros pasos
+
+x <- 1:5
+y <- 1:5
+Y = 2:6  # mala practica de asignación
+z <- 5:8
+
+x
+y
+Y
+
+length(x)
+
+class(x)
+```
